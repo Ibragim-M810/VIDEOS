@@ -1,0 +1,395 @@
+SEO, AEO, and GEO. Most people are very
+confused about what these acronyms and
+terms actually mean. And in fact, a lot
+of the experts still argue about it to
+this day. But I can tell you what isn't
+confusing, and that is the result when
+you get this right. Cuz when it works,
+it really works. Like some of our
+community members are able to index more
+than a thousand city pages, which then
+results in getting more than 99 booked
+appointments every single month with no
+ad spent and not a single dollar spent.
+Not only that, being able to rank
+locally in the map pack and organically
+and getting cited in the AI overviews.
+And this is what happens when you
+understand the three layers of this new
+AI search. And in this video, I'm going
+to give you a complete breakdown of
+these three layers, how they work
+together, how one doesn't work without
+the other, and the exact plan that is
+driving these type of results for more
+than 400 of our community members. If
+you don't know me, my name is Niko. I've
+been in SEO for more than 10 years and I
+run a community of more than 400 small
+business owners and agency owners where
+we help them, support them, and teach
+them to rank number one in the AI search
+engines with, of course, the help of AI
+tools. But let's get started right away.
+We first need to understand why on earth
+all of these concepts exist. You see,
+back in the day, SEO was a little bit
+more easy. You would write good content,
+you would rank very well, you would get
+a lot of traffic, the traffic would
+convert into leads or sales. You're kind
+of done. Bob's your uncle. Now things
+are a little bit more difficult cuz all
+of a sudden in 2015 there about Google
+started giving you the answers directly
+in these fitted snippets. And then in
+2022 chatbt launched and a lot of people
+started searching on that platform
+instead of Google. And in 2024 Google
+started rolling out AI overviews and
+they started keeping you on their
+platform more so and stopping people
+from clicking through to your website.
+And now in 2026,
+more than 80% of all searches in Google
+end up with zero clicks because we all
+just get the answer. And that's even
+higher using AI mode. It's about 93% of
+zero click. And the industry's response
+to all this is essentially three
+acronyms, three different strategies,
+and way too much confusion. So let's
+clear this all up right now by starting
+with the foundations. Firstly, let's
+start by understanding what SEO is if
+you don't know already. This is search
+engine optimization. The act of
+optimizing for any search engine so that
+you get found easier. And this isn't
+just optimizing for things like Google,
+GPT, and Plexity, but it can also refer
+to optimizing in other platforms like
+YouTube, Tik Tok, Instagram, and even
+Pinterest. So, when people say, "Ah,
+don't worry about SEO. It's all dead."
+They have no idea what they're talking
+about because the act of optimizing
+yourself to get found easier will always
+almost exist. then right now it still
+works very well. And here is a stat to
+prove that SEO still fundamentally
+matters. You see, 76% of all AI overview
+citations come from the top 10 pages of
+that search result. Meaning that if
+you're not ranking well for traditional
+SEO, you're not going to rank well for
+AI overviews. Now, there's always a rule
+to the exceptions, but you should always
+kind of go with the main rules here. So
+SEO is our base layer. Without doing
+this correctly, we're not going to do be
+able to do the next two steps correctly
+because trying to do GEO or AEO without
+the SEO fundamentals is a little bit
+like saying, you know what, I want to
+learn how to swim butterfly without even
+learning how to stay afloat on the water
+yet. It ain't going to work. Now, I
+think SEO can be really summarized into
+three main fundamentals, at least to
+keep things nice and easy. The first one
+is on-site SEO. This is things like
+optimizing your content. Is it actually
+adding any value? Does your website
+structure make sense? And for me, this
+also includes the conversion
+friendliness of your website. Are you
+actually getting conversions? Because
+there's no point of ranking a website if
+you're not getting any sales or leads.
+Number two is technical optimization.
+This is where things get obviously a
+little bit more technical. These are
+things like your schema. Is your URL
+structure done correctly? Do you have
+any errors like 404 not found and things
+like that? Number three is offsite SEO.
+All the things you can do away from your
+website. Can you get back links to your
+website from another website? Are you
+getting your brand mentioned somewhere?
+How's your LinkedIn profile, your
+YouTube profile? All these things really
+matter, not only in SEO, but to get your
+higher visibility in the AI search
+engines. And again, without these three
+fundamentals of SEO, you're not going
+anywhere. And if this is already
+daunting, don't worry. I have a free
+3-hour tutorial that will teach you
+everything you need to know about how to
+do SEO with the help of AI, so you can
+do this a little bit quicker. I'll leave
+it in the links below. Now, let's
+explain AEO because this one gets
+confused a lot. Now, this stands for
+answer engine optimization, and it's
+actually been around a lot longer than
+you realize. These are things like
+little search snippets. For example,
+when you look up weather in New York,
+you just get the answer right away in a
+little widget. Or when you're converting
+USD to AUD, Google just gives you the
+answer right away without the need to
+click through to something like Wise to
+get the answer. Now, this is where
+things started getting mixed up a little
+bit because when GPT and Perplexity
+started coming out, people started
+referring to these as these new search
+engines as answer engines. And fair
+enough, they did give you the answer.
+And that was where the line started
+getting blurred between answer engine
+optimization, meaning optimizing for
+these featured snippets or optimizing
+for things like GPT search and
+perplexity. And for me, AEO will always
+be optimizing for these featured
+snippets. And also these people also ask
+things but also gets you a lot of
+traffic if you do get it right. Now we
+can move on to the main one that
+everyone wants to know how to dominate
+and that is GEO or generative engine
+optimization. And for me this is the act
+of optimizing your website, your
+structure, your content and your
+authority to get seen, cited and
+recommended by these AI search engines.
+Again, things like GBD, search,
+perplexity, Google AI overviews,
+essentially any large language model
+with access to the internet. And again,
+I want to reiterate, one does not work
+without the other. SEO is the
+foundation. Then comes AEO. And once we
+do all these correctly, we're going to
+do GEO very, very well. That being said,
+there are some specific methods that you
+should probably do in order to give
+yourself the highest opportunity to get
+cited by the AI search engines. Let's
+start with your transactional pages and
+the structure of your website that you
+cannot get wrong. I like starting with a
+practical example. I think it's just
+easier to kind of map it all out. So,
+let's say for this instance, you're a
+local business. You're a plumber in
+Austin, Texas. And yes, before you ask
+me in the comments, this can work for
+any type of business. I just kind of
+want to give you a bit of an
+architecture. The first thing you need
+to consider is that you probably have
+more than one service. And for the love
+of God, do not put all your services in
+one page. This causes all your services
+to be competing against each other and
+you're also not answering the user's
+search intent as well as you could. So,
+for example, in this instance, one
+plumber might have four services.
+Emergency plumbing services, pipe leak
+repair, hot water installation, and
+bathroom renovation. Each one has their
+own dedicated service. Now, one thing
+that a lot of people forget or probably
+don't even know is that an absolute must
+is the content between these four
+services pages must differentiate 50%
+from one page to the other. And you
+might think, well, this is a little bit
+hard, but it isn't at all if you think
+about it because we can differentiate in
+a lot of ways. The title tag of the
+page, the meta description, the H1's,
+the H2s, the first part of the sentence,
+and more importantly, the service
+schema. The schema should be relevant to
+the service on that page. All of these
+things are going to allow you to make
+sure that all these pages are different
+enough that they don't get kind of
+bundled up into one. Now, if you're a
+local business, you might offer your
+services in many locations. Well, we
+want a parent areas served pages. For
+example, this business has a location
+pages with five pages illustrating the
+five locations where they offer their
+services. Things like Rollingwood,
+Westlake Hills, Hyde Park, Windsor Park.
+You get the idea. And if you want to
+take it a step further and dominate, you
+want each one of these services pages
+below them or as a child page to have
+their dedicated service in that location
+page. So, for example, Rollingwood would
+have a page that's dedicated for
+emergency plumbing in Rollingwood.
+Westlake Hills would have another page
+dedicated to that emergency plumbing in
+West Lake Hills. And again, you might
+think now, well, that means I got to do
+nearly over a 100 pages for my website.
+Yes, this back in the day or maybe still
+is kind of referred to as programmatic
+SEO and it can work very very well if
+you do it correctly and if you stick to
+the fundamentals that we've just gone
+through good page structure and each one
+of these pages must differentiate the
+content 50% to the next which things
+like the title tag the schema and all
+the content there schema is the one you
+cannot miss out particularly the service
+schema now we've figured out your
+services pages and the structure but
+obviously GEO requires a little bit more
+and part of that is your content,
+otherwise known as your blog post. And I
+hear a lot of fluff in the internet
+saying that blogs are useless. They
+don't get you traffic anymore. And I
+couldn't disagree more. The purpose of
+the blogs has shifted. Yes. You see,
+their purpose used to be to write a
+blog, rank it, get you traffic, and
+through internal links, ideally take
+people through the pages that would
+actually convert. And whilst there's
+still some of that, there's a very
+important new purpose that the blogs
+bring, and that's to turn you into the
+topical authority figure within your
+niche. So, how do you become this
+topical authority figure? Well, you
+write a lot about a certain topic,
+ideally not duplicating it, but for
+example, in the same instance of this
+plumber, you might have a lot of article
+guides on pipe maintenance. So, one blog
+might be, well, how to prevent frozen
+pipes in Austin winters. I don't know if
+you freeze your pipes there, but you get
+the idea. signs your pipes need
+replacing, what to do if your pipes
+burst at night. You get the idea. All of
+this content needs to be written and
+ideally in a very specific format. And
+this format can be referred to as the
+capsule content technique. And I'll
+leave this link this article linked
+below so you can have a read of it and
+go through it. I also have a massive
+tutorial on it. But it's essentially
+very simple. Can the content that I'm
+reading in the blog post, if I take that
+little piece of content out, that
+sentence, will it make sense by itself?
+Right? So, what you want to do is
+ideally have the H2 within that blog
+asking a question. So, for example, I
+might have in a blog about what is SEO,
+a H2 asking what is technical SEO? And a
+bad example of this is answering that
+right away, saying, "In today's digital
+landscape, businesses are increasingly
+looking for ways to improve yada yada
+yada." So encapsulated cuz I'm not
+answering right away. A good example of
+having the H2 as technical SEO right
+underneath that in the sentence, I want
+to get straight to the answer and say,
+"Technical SEO is the process of
+optimizing your website infrastructure
+so that search engines can crawl, index,
+and rank your pages effectively." I've
+encapsulated that little piece of
+content by itself. This makes it very
+easy for the AI search engines to grab
+your sentence and use this as an answer.
+So, you know about your services pages,
+your structure, and your content. What
+now? Well, it all comes about to
+diversification, diversification, and a
+little bit more content diversification.
+And this is simply because the AI search
+engines are citing a lot of things like
+YouTube, Tik Tok, Instagram, and a lot
+more things. So, with the blog post that
+we saw before about taking care of your
+frozen pipes, there's a naughty metaphor
+there somewhere, but never mind. You
+might want to also make a YouTube video
+about taking care of your frozen pipes
+and also a short and a Tik Tok video and
+all these things. And it might seem like
+a lot of work. You want to get
+repurposed io for that. I don't get paid
+by them. It's just made my life a lot
+easier where you publish short form
+content in one platform and then it gets
+repurposed for the rest. Admittedly, not
+the best strategy, but one that's helped
+me a lot. The idea here is to spread
+your digital footprint out to give you
+the highest possibility to get cited for
+your brand to get cited not just from
+your blog post but from your YouTube
+videos, from your Tik Toks and
+Instagram, so on and so forth. Now,
+here's the part that should make you
+feel good about all of this. And don't
+get overwhelmed with all this work
+because in reality, if you just do good
+solid SEO, you've already done 70% of
+the work because it's pretty much all
+the same. And the other 30% goes to the
+strategies that we just talked about
+like capture content technique, the
+structure of your services pages, and
+how you structure your content as well.
+So you get seen as the subject authority
+figure within your niche. And if you
+ever get people kind of shouting these
+acronyms at you and getting more
+confused, here's a quick way that I like
+to remember it. SEO gets you found by
+the search engines. AEO allows you to be
+the answer. And GEO gets you
+recommended. It's really not that simple
+when you think about it. So, if you're
+just starting your journey into
+optimizing for the AI search engines, we
+now know that you need to start with
+SEO. And again, I've done a three-hour
+SEO tutorial that you can watch. I'll
+leave that in the screen right now.
+Please take your time with it. And if
+you want a little bit more support in
+terms of a community where we help you,
+we teach you, you have weekly Q&As's and
+even a personalized onboarding session
+with myself so I can help you out. You
+can always check out our community. And
+I've even left a free AI search starter
+kit that you can download that is also
+in the video description below. And if
+you have any questions about what I
+talked about, leave it in the comments
+and I'll do my best to respond to
+everybody. Thanks so much for watching.
